@@ -2,6 +2,8 @@
 
 Routiflex is an Android routine planner by Vantage Data Media. When your day changes, you can set a finish time, preview a shorter routine and keep the steps that matter.
 
+[Visit Routiflex](https://routiflex.pages.dev/)
+
 The current `index.html` is a temporary coming soon page. Keep Vantage Data Media as plain text throughout the website, including the footer.
 
 ## Website brief
@@ -16,6 +18,6 @@ The current `index.html` is a temporary coming soon page. Keep Vantage Data Medi
 
 For the static site, edit `index.html` in the repository root and relative asset paths. Preview locally with `python -m http.server 8000` and open http://localhost:8000/. Document any different build steps here.
 
-Check the site under a subdirectory as well as at the domain root. GitHub Pages would normally serve this repository at `/routiflex-website/`. Hosting under `/routiflex-privacy/website/` would require a separate deployment into the policy site. Preserve the policy’s root page.
+Cloudflare Pages deploys the repository root from `main` to https://routiflex.pages.dev/ with no build command. Keep the privacy policy at its existing address.
 
 Keep app source, signing files, private test links, personal data and credentials out of this public repository.
