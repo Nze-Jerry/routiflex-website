@@ -1,8 +1,8 @@
 # Routiflex website
 
-Routiflex is an Android routine planner by [Vantage Data Media](https://vantagedatamedia.com/). When your day changes, you can set a finish time, preview a shorter routine and keep the steps that matter.
+Routiflex is an Android routine planner by Vantage Data Media. When your day changes, you can set a finish time, preview a shorter routine and keep the steps that matter.
 
-This public repository is ready for website development. The website has not yet been deployed.
+The current `index.html` is a temporary coming soon page. Keep Vantage Data Media as plain text throughout the website, including the footer.
 
 ## Website brief
 
@@ -14,7 +14,7 @@ This public repository is ready for website development. The website has not yet
 
 ## Development and hosting
 
-For a static site, start with `index.html` in the repository root and relative asset paths. Preview locally with `python -m http.server 8000` and open http://localhost:8000/. Document any different build steps here.
+For the static site, edit `index.html` in the repository root and relative asset paths. Preview locally with `python -m http.server 8000` and open http://localhost:8000/. Document any different build steps here.
 
 Check the site under a subdirectory as well as at the domain root. GitHub Pages would normally serve this repository at `/routiflex-website/`. Hosting under `/routiflex-privacy/website/` would require a separate deployment into the policy site. Preserve the policy’s root page.
 
