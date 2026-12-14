@@ -1,0 +1,24 @@
+# Local environment and signing material
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.p12
+*.aab
+*.apk
+local.properties
+key.properties
+
+# Local build and editor files
+node_modules/
+.wrangler/
+.vercel/
+.cache/
+__pycache__/
+.venv/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
