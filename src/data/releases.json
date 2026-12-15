@@ -1,0 +1,81 @@
+{
+  "released": [
+    {
+      "version": "1.4.5", "build": 17, "date": "2026-12-15", "dateLabel": "15 December 2026",
+      "status": "Launch candidate", "pillClass": "pill-gold",
+      "summary": "The version prepared for Google Play closed testing and the public launch.",
+      "items": [
+        "<strong>Snooze with a volume key.</strong> While an alarm rings, pressing a volume button snoozes it and puts the volume back as it was.",
+        "<strong>Offline access you can rely on.</strong> A yearly plan stays unlocked for up to 183 days without internet, counted from the last time Google Play confirmed it online. Lifetime stays unlocked offline indefinitely.",
+        "<strong>Quiet reminders</strong> on Today 30, 14, 7, 3 and 1 days before a yearly plan needs to be confirmed online again.",
+        "<strong>Open-source notices</strong> under Settings, About.",
+        "A clearer message beside Scan when the camera is off, with Type the code instead.",
+        "The home-screen widget no longer shows a stopped routine as in progress."
+      ]
+    },
+    {
+      "version": "1.4.4", "build": 16, "date": "2026-12-14", "dateLabel": "14 December 2026",
+      "status": "Tested, not released", "pillClass": "pill-muted",
+      "summary": "Stronger privacy around transfers, backups and the diary.",
+      "items": [
+        "Routiflex's own offline QR scanner for phone-to-phone transfers. The camera is asked for only when you tap Scan the code, and nothing is sent anywhere when you scan.",
+        "Stronger encrypted backups (600,000 key rounds, passwords of at least 10 characters). Older backups still restore.",
+        "The diary and evening reflection are kept out of screenshots and the recent-apps preview while a lock is on.",
+        "Frequently asked questions and the privacy policy under Settings, About."
+      ]
+    },
+    {
+      "version": "1.4.1", "build": 12, "date": "2026-12-11", "dateLabel": "11 December 2026",
+      "status": "Tested, not released", "pillClass": "pill-muted",
+      "summary": "Delete a routine, modern menus and larger playing cards.",
+      "items": [
+        "Delete a routine from its menu in My routines, with Archive offered instead. Past runs stay in History.",
+        "Menus open under their button as rounded cards, with an icon beside each choice.",
+        "Larger playing cards in Crazy Eights, Gin Rummy and Solitaire."
+      ]
+    },
+    {
+      "version": "1.4.0", "build": 8, "date": "2026-12-10", "dateLabel": "10 December 2026",
+      "status": "Tested, not released", "pillClass": "pill-muted",
+      "summary": "Plan a whole week at once, and colour.",
+      "items": [
+        "<strong>Plan my week:</strong> work days, hours (overnight allowed), travel time, rest days and where each routine goes, for one week up to a year. Preview every day, apply once, undo in one tap.",
+        "The + button on Today, Library, Reminders and History.",
+        "Five colour themes in light and dark, and History in colour."
+      ]
+    },
+    {
+      "version": "1.3.0", "build": 7, "date": "2026-12-09", "dateLabel": "9 December 2026",
+      "status": "Tested, not released", "pillClass": "pill-muted",
+      "summary": "Card games and small daily features.",
+      "items": [
+        "Crazy Eights, Gin Rummy and Solitaire against Routiflex, at three levels, with calm words on the card backs.",
+        "Morning and evening check-ins, the word of the day, small habits, a wind-down reminder and a weekly review."
+      ]
+    },
+    {
+      "version": "1.2.0", "build": 6, "date": "2026-12-08", "dateLabel": "8 December 2026",
+      "status": "Tested, not released", "pillClass": "pill-muted",
+      "summary": "A Today screen built around the next action.",
+      "items": [
+        "One clear card for what is next, with Start and Adjust time in thumb reach.",
+        "Erase my personal data, and single walks, runs and kept words can be deleted."
+      ]
+    },
+    {
+      "version": "1.1.0", "build": 4, "date": "2026-12-06", "dateLabel": "6 December 2026",
+      "status": "Tested, not released", "pillClass": "pill-muted",
+      "summary": "Movement, time-aware plans and languages.",
+      "items": [
+        "Daily steps from the phone's own step counter, plus Quick Walk and Quick Run.",
+        "Common tasks, What if my week changes?, Make this my usual time and Help me restart.",
+        "Spanish and Arabic (right to left), and optional calendar busy times."
+      ]
+    }
+  ],
+  "planned": [
+    {"title": "Public release on Google Play", "text": "Routiflex 1.4.5 goes to closed testing first. This site will link to the official listing when it is public."},
+    {"title": "A Windows edition", "text": "The code is kept compatible, but there is no date. It is not promised."},
+    {"title": "A watch companion", "text": "Being considered. There is no date, and it is not promised."}
+  ]
+}

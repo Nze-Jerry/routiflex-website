@@ -1,0 +1,751 @@
+{
+  "_readme": "Website screenshots. Originals (full resolution) are kept outside the repo; run node tools/images.mjs to make the WebP files. Real screens from the Routiflex 1.4.5 (build 17) release build on emulators, with made-up demo data.",
+  "originals": "../Routiflex/marketing/screenshots/Website-1.4.5",
+  "categories": [
+    {
+      "id": "today",
+      "label": "Today"
+    },
+    {
+      "id": "routines",
+      "label": "Routines"
+    },
+    {
+      "id": "changes",
+      "label": "When plans change"
+    },
+    {
+      "id": "week",
+      "label": "Week and shifts"
+    },
+    {
+      "id": "reminders",
+      "label": "Alarms and reminders"
+    },
+    {
+      "id": "wellbeing",
+      "label": "Wellbeing"
+    },
+    {
+      "id": "progress",
+      "label": "History and insights"
+    },
+    {
+      "id": "data",
+      "label": "Privacy and data"
+    },
+    {
+      "id": "languages",
+      "label": "Languages"
+    }
+  ],
+  "gallery": [
+    "p-today",
+    "p-routine",
+    "p-editor",
+    "p-library",
+    "p-common",
+    "p-running",
+    "p-focus",
+    "p-adjust",
+    "p-adjust-warn",
+    "p-leave",
+    "p-gap",
+    "p-energy",
+    "p-whatif",
+    "p-week",
+    "p-shift",
+    "p-plan-week",
+    "p-roster",
+    "p-alarms",
+    "p-alarm-edit",
+    "p-water",
+    "p-medication",
+    "p-habits",
+    "p-diary",
+    "p-walk",
+    "p-moment",
+    "p-cards",
+    "p-history",
+    "p-insights",
+    "p-review",
+    "p-settings",
+    "p-backup",
+    "p-transfer",
+    "es-today",
+    "es-adjust",
+    "es-week",
+    "ar-today",
+    "ar-running",
+    "ar-reminders",
+    "ar-library",
+    "f-today",
+    "f-week",
+    "f-history",
+    "t-today",
+    "t-week",
+    "t-history",
+    "t-diary",
+    "t-cards"
+  ],
+  "items": {
+    "p-today": {
+      "file": "p-today.png",
+      "device": "phone",
+      "cat": "today",
+      "lang": "English",
+      "caption": "Today: what is next",
+      "alt": "The Today screen: Morning Reset up next with its finish-by time, Start routine and Adjust time, the trial line, the next reminder and shortcuts. On the emulator it says there is no step counter.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-routine": {
+      "file": "p-routine.png",
+      "device": "phone",
+      "cat": "routines",
+      "lang": "English",
+      "caption": "A routine and its steps",
+      "alt": "The Focus Block routine page: four steps with their lengths, essential steps marked, the planned time left and the expected finish, with Adjust time and Start.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-editor": {
+      "file": "p-editor.png",
+      "device": "phone",
+      "cat": "routines",
+      "lang": "English",
+      "caption": "Editing a step",
+      "alt": "Editing a routine step: its name, minutes, a shorter length and name for busy days, the Essential switch and what the step waits for.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-library": {
+      "file": "p-library.png",
+      "device": "phone",
+      "cat": "routines",
+      "lang": "English",
+      "caption": "Starters in the Library",
+      "alt": "The Library with My routines, Common tasks and ready-made starter routines, each with its shortest and full length.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-common": {
+      "file": "p-common.png",
+      "device": "phone",
+      "cat": "routines",
+      "lang": "English",
+      "caption": "Common tasks",
+      "alt": "Common tasks for the morning, each with how long it usually takes, four ticked and a running total of 11 minutes.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-running": {
+      "file": "p-running.png",
+      "device": "phone",
+      "cat": "routines",
+      "lang": "English",
+      "caption": "A routine in progress",
+      "alt": "Morning Reset in progress: the current step with its elapsed and planned time, a warning that at this pace you finish 12 minutes after you need to leave, Help me leave on time, Pause, Adjust time and Done.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-focus": {
+      "file": "p-focus.png",
+      "device": "phone",
+      "cat": "routines",
+      "lang": "English",
+      "caption": "Focus and breaks",
+      "alt": "Focus and breaks set-up: focus length, break length and number of rounds, with the total time and when it ends.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-adjust": {
+      "file": "p-adjust.png",
+      "device": "phone",
+      "cat": "changes",
+      "lang": "English",
+      "caption": "Adjust time preview",
+      "alt": "Adjust time preview for 25 minutes: essential steps stay, Gentle stretch is shortened, Breakfast is left out. Nothing is saved until you accept.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-adjust-warn": {
+      "file": "p-adjust-warn.png",
+      "device": "phone",
+      "cat": "changes",
+      "lang": "English",
+      "caption": "When the essentials do not fit",
+      "alt": "Adjust time with 8 minutes: the essential steps need 12, with the choices Extend by 4 min, Edit plan or Stop for today.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-leave": {
+      "file": "p-leave.png",
+      "device": "phone",
+      "cat": "changes",
+      "lang": "English",
+      "caption": "Help me leave on time",
+      "alt": "Help me leave on time: you have 26 minutes before you leave, so the essential steps stay and Breakfast is left out.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-gap": {
+      "file": "p-gap.png",
+      "device": "phone",
+      "cat": "changes",
+      "lang": "English",
+      "caption": "I have a gap",
+      "alt": "I have a gap with 20 minutes: steps from today that fit, each with a full and a short version.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-energy": {
+      "file": "p-energy.png",
+      "device": "phone",
+      "cat": "changes",
+      "lang": "English",
+      "caption": "Energy check-in",
+      "alt": "Energy check-in from 1 (very low) to 5 (high), with the note that only Routiflex on this phone sees it.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-whatif": {
+      "file": "p-whatif.png",
+      "device": "phone",
+      "cat": "changes",
+      "lang": "English",
+      "caption": "What if my week changes?",
+      "alt": "What if my week changes: Strength Training gets 25 of its 55 minutes on Wednesday. No later day has room, so the choice is a shorter Wednesday; protected rest days are never used.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-week": {
+      "file": "p-week.png",
+      "device": "phone",
+      "cat": "week",
+      "lang": "English",
+      "caption": "Week planner",
+      "alt": "Week planner with weekly goals for Focus Block and Strength Training, and each day with its work hours and planned routines.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-shift": {
+      "file": "p-shift.png",
+      "device": "phone",
+      "cat": "week",
+      "lang": "English",
+      "caption": "My shift changed",
+      "alt": "My shift changed for Tuesday, new hours 10 AM to 6 PM: Morning Reset still fits; Focus Block clashes and can move earlier, be shortened, be kept or skipped.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-plan-week": {
+      "file": "p-plan-week.png",
+      "device": "phone",
+      "cat": "week",
+      "lang": "English",
+      "caption": "Plan my week",
+      "alt": "Plan my week: work days, work hours, time to get to work and rest days for the whole week.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-roster": {
+      "file": "p-roster.png",
+      "device": "phone",
+      "cat": "week",
+      "lang": "English",
+      "caption": "A rotating roster",
+      "alt": "A new rotating roster from the Four on, four off preset: an eight-day cycle of 12-hour work days and days off.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-alarms": {
+      "file": "p-alarms.png",
+      "device": "phone",
+      "cat": "reminders",
+      "lang": "English",
+      "caption": "Alarms and reminders",
+      "alt": "The Reminders tab: a 6:45 weekday wake-up alarm linked to Morning Reset, drink-water reminders three times a day and a Vitamin D reminder.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-alarm-edit": {
+      "file": "p-alarm-edit.png",
+      "device": "phone",
+      "cat": "reminders",
+      "lang": "English",
+      "caption": "Setting a wake-up alarm",
+      "alt": "Wake-up alarm settings: time, repeat days, label, sound, vibration, snooze length, a linked routine and an optional leave-by time.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-water": {
+      "file": "p-water.png",
+      "device": "phone",
+      "cat": "reminders",
+      "lang": "English",
+      "caption": "Drink water",
+      "alt": "Drink water settings: from 10 AM until 4 PM every 180 minutes, the days, Remind me later and the sound. Drink water is free.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-medication": {
+      "file": "p-medication.png",
+      "device": "phone",
+      "cat": "reminders",
+      "lang": "English",
+      "caption": "Medication reminder",
+      "alt": "A medication reminder: its time, days, optional start and end dates, and the switch that keeps its name off the lock screen.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-habits": {
+      "file": "p-habits.png",
+      "device": "phone",
+      "cat": "wellbeing",
+      "lang": "English",
+      "caption": "Habits and the word of the day",
+      "alt": "Today further down: the morning check-in, the word of the day and three small habits with their weekly counts.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-diary": {
+      "file": "p-diary.png",
+      "device": "phone",
+      "cat": "wellbeing",
+      "lang": "English",
+      "caption": "Private diary",
+      "alt": "The diary: a New entry button and entries with energy, mood and short notes.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-walk": {
+      "file": "p-walk.png",
+      "device": "phone",
+      "cat": "wellbeing",
+      "lang": "English",
+      "caption": "Walks and runs",
+      "alt": "Walks and runs in History, each with its date, active time and steps.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-moment": {
+      "file": "p-moment.png",
+      "device": "phone",
+      "cat": "wellbeing",
+      "lang": "English",
+      "caption": "Take a moment",
+      "alt": "Take a moment with Draw a card, Card games and Kept words.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-cards": {
+      "file": "p-cards.png",
+      "device": "phone",
+      "cat": "wellbeing",
+      "lang": "English",
+      "caption": "A card game",
+      "alt": "A game of Crazy Eights against Routiflex: its cards face down with calm words on the backs, the discard pile and your hand with playable cards highlighted.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-history": {
+      "file": "p-history.png",
+      "device": "phone",
+      "cat": "progress",
+      "lang": "English",
+      "caption": "History and progress",
+      "alt": "History for last week: finished in full and short, active time, a bar a day, the walks summary and a month calendar marking each day.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-insights": {
+      "file": "p-insights.png",
+      "device": "phone",
+      "cat": "progress",
+      "lang": "English",
+      "caption": "Insights",
+      "alt": "Insights worked out on the phone: how often each routine was finished in full, and energy patterns by weekday.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-review": {
+      "file": "p-review.png",
+      "device": "phone",
+      "cat": "progress",
+      "lang": "English",
+      "caption": "Weekly review",
+      "alt": "The weekly review: routines finished in full and short, nothing stopped or skipped, active time and days with a routine.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-settings": {
+      "file": "p-settings.png",
+      "device": "phone",
+      "cat": "data",
+      "lang": "English",
+      "caption": "Settings",
+      "alt": "The top of Settings: colour themes, time format, week start, countdown clicks and the voice for spoken cues.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-backup": {
+      "file": "p-backup.png",
+      "device": "phone",
+      "cat": "data",
+      "lang": "English",
+      "caption": "Backup and export",
+      "alt": "Backup and export: an encrypted backup, restore, moving to another phone over Wi-Fi, and readable exports.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "p-transfer": {
+      "file": "p-transfer.png",
+      "device": "phone",
+      "cat": "data",
+      "lang": "English",
+      "caption": "Phone-to-phone transfer",
+      "alt": "Sending to another phone over Wi-Fi: the diary is off by default; walks and runs carry no location.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "es-today": {
+      "file": "es-today.png",
+      "device": "phone",
+      "cat": "languages",
+      "lang": "Español",
+      "caption": "Hoy, en español",
+      "alt": "The Today screen in Spanish, with the next routine and shortcuts.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "es-adjust": {
+      "file": "es-adjust.png",
+      "device": "phone",
+      "cat": "languages",
+      "lang": "Español",
+      "caption": "Ajustar el tiempo",
+      "alt": "The Adjust time preview in Spanish.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "es-week": {
+      "file": "es-week.png",
+      "device": "phone",
+      "cat": "languages",
+      "lang": "Español",
+      "caption": "Planificador semanal",
+      "alt": "The week planner in Spanish.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "ar-today": {
+      "file": "ar-today.png",
+      "device": "phone",
+      "cat": "languages",
+      "lang": "العربية",
+      "caption": "اليوم، بالعربية",
+      "alt": "The Today screen in Arabic, laid out from right to left.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "ar-running": {
+      "file": "ar-running.png",
+      "device": "phone",
+      "cat": "languages",
+      "lang": "العربية",
+      "caption": "روتين قيد التشغيل",
+      "alt": "A routine in progress in Arabic, laid out from right to left.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "ar-reminders": {
+      "file": "ar-reminders.png",
+      "device": "phone",
+      "cat": "languages",
+      "lang": "العربية",
+      "caption": "التنبيهات",
+      "alt": "The Reminders tab in Arabic, laid out from right to left.",
+      "w": 720,
+      "h": 1600,
+      "widths": [
+        360,
+        720
+      ]
+    },
+    "f-today": {
+      "file": "f-today.png",
+      "device": "fold",
+      "cat": "today",
+      "lang": "English",
+      "caption": "Today on a foldable",
+      "alt": "The Today screen on an unfolded foldable phone, with the side rail on the left and the shortcuts in one row.",
+      "w": 1080,
+      "h": 1120,
+      "widths": [
+        540,
+        1080
+      ]
+    },
+    "f-week": {
+      "file": "f-week.png",
+      "device": "fold",
+      "cat": "week",
+      "lang": "English",
+      "caption": "Week planner on a foldable",
+      "alt": "The week planner on an unfolded foldable phone.",
+      "w": 1080,
+      "h": 1120,
+      "widths": [
+        540,
+        1080
+      ]
+    },
+    "f-history": {
+      "file": "f-history.png",
+      "device": "fold",
+      "cat": "progress",
+      "lang": "English",
+      "caption": "History on a foldable",
+      "alt": "History on an unfolded foldable phone, with the week in numbers and the month calendar.",
+      "w": 1080,
+      "h": 1120,
+      "widths": [
+        540,
+        1080
+      ]
+    },
+    "t-today": {
+      "file": "t-today.png",
+      "device": "tablet",
+      "cat": "today",
+      "lang": "English",
+      "caption": "Today on a tablet",
+      "alt": "The Today screen on a tablet in landscape, with the side rail.",
+      "w": 1200,
+      "h": 750,
+      "widths": [
+        600,
+        1200
+      ]
+    },
+    "t-week": {
+      "file": "t-week.png",
+      "device": "tablet",
+      "cat": "week",
+      "lang": "English",
+      "caption": "Week planner on a tablet",
+      "alt": "The week planner on a tablet with weekly goals and the days of the week.",
+      "w": 1200,
+      "h": 750,
+      "widths": [
+        600,
+        1200
+      ]
+    },
+    "t-history": {
+      "file": "t-history.png",
+      "device": "tablet",
+      "cat": "progress",
+      "lang": "English",
+      "caption": "History on a tablet",
+      "alt": "History on a tablet with the week in numbers and the month calendar.",
+      "w": 1200,
+      "h": 750,
+      "widths": [
+        600,
+        1200
+      ]
+    },
+    "t-diary": {
+      "file": "t-diary.png",
+      "device": "tablet",
+      "cat": "wellbeing",
+      "lang": "English",
+      "caption": "Diary on a tablet",
+      "alt": "The diary on a tablet, with entries and the New entry button.",
+      "w": 1200,
+      "h": 750,
+      "widths": [
+        600,
+        1200
+      ]
+    },
+    "t-cards": {
+      "file": "t-cards.png",
+      "device": "tablet",
+      "cat": "wellbeing",
+      "lang": "English",
+      "caption": "Card games on a tablet",
+      "alt": "A Solitaire game on a tablet.",
+      "w": 1200,
+      "h": 750,
+      "widths": [
+        600,
+        1200
+      ]
+    },
+    "ar-library": {
+      "file": "ar-library.png",
+      "device": "phone",
+      "cat": "languages",
+      "lang": "العربية",
+      "caption": "المكتبة، بالعربية",
+      "alt": "The Library in Arabic, laid out from right to left, with translated starter routines.",
+      "widths": [
+        360,
+        720
+      ],
+      "w": 720,
+      "h": 1600
+    }
+  }
+}

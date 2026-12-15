@@ -1,0 +1,133 @@
+<!--meta {
+  "path": "/pricing/",
+  "title": "Pricing – free alarms and reminders, 7-day trial, yearly or lifetime",
+  "description": "Routiflex pricing: a 7-day free trial with no card needed, then yearly or lifetime access through Google Play. Wake-up alarms, water and medication reminders are free forever.",
+  "crumbs": [["Pricing", "/pricing/"]],
+  "priority": "0.8",
+  "headingIds": true
+} -->
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Pricing</p>
+    <h1>Try everything for {{trialDays}} days. Keep the essentials free.</h1>
+    <p class="lede">When you first open Routiflex you get {{trialDays}} days of full access. No card is needed and nothing is charged automatically. After that, the free features keep working, and the full planner is a yearly subscription or a one-time purchase through Google Play.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="plans">
+      <article class="plan">
+        <h2 class="h3">Free</h2>
+        <p class="price price-tba">Always free</p>
+        <ul class="ticks">
+          <li>{{> icon check}}Wake-up alarms, with snooze and Skip next</li>
+          <li>{{> icon check}}Drink water and medication reminders</li>
+          <li>{{> icon check}}Habits, check-ins, word of the day</li>
+          <li>{{> icon check}}Daily steps and Draw a card</li>
+          <li>{{> icon check}}Reading your history and diary</li>
+          <li>{{> icon check}}App lock, backup, export and transfer</li>
+        </ul>
+        <p class="plan-foot">No purchase needed, during or after the trial.</p>
+      </article>
+      <article class="plan is-featured">
+        <h2 class="h3">Yearly</h2>
+        {{> price_yearly}}
+        <ul class="ticks">
+          <li>{{> icon check}}The complete planner, every feature</li>
+          <li>{{> icon check}}Renews each year until you cancel</li>
+          <li>{{> icon check}}Cancel any time in Google Play</li>
+          <li>{{> icon check}}Up to {{offlineDays}} days offline between online checks</li>
+        </ul>
+        <p class="plan-foot">Cancelling keeps full access until the end of the period you paid for.</p>
+      </article>
+      <article class="plan">
+        <h2 class="h3">Lifetime</h2>
+        {{> price_lifetime}}
+        <ul class="ticks">
+          <li>{{> icon check}}The complete planner, every feature</li>
+          <li>{{> icon check}}Pay once and keep it</li>
+          <li>{{> icon check}}No renewal</li>
+          <li>{{> icon check}}Stays unlocked offline</li>
+        </ul>
+        <p class="plan-foot">Restore it on a new phone with the same Google account.</p>
+      </article>
+    </div>
+    <p class="note text-center mt-s">{{> price_note}}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap prose">
+    <h2>What is free and what needs full access</h2>
+    <p>Nothing is deleted when the trial ends. Your routines, history and diary stay readable, and a routine already under way can be finished.</p>
+  </div>
+  <div class="wrap">
+    <div class="table-wrap mt">
+      <table>
+        <caption class="visually-hidden">Routiflex features after the trial, free or with full access</caption>
+        <thead><tr><th scope="col">Feature</th><th scope="col">Free forever</th><th scope="col">Full access</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Wake-up alarms, Drink water, Medication reminders</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Habits, morning and evening check-ins, word of the day, wind-down reminder</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Daily steps, Draw a card, language and voice</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Reading History and the diary, weekly review figures, focus time</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">App lock, backup, restore, export, Wi-Fi transfer, Erase my personal data</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Creating, editing and starting routines</th><td class="no">No</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Adjust time, I have a gap, My shift changed</th><td class="no">No</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Week planner, Plan my week, What if my week changes?</th><td class="no">No</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Insights, mood and energy patterns, suggestions, new diary entries</th><td class="no">No</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Quick Walk and Quick Run, card games</th><td class="no">No</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Common tasks saving, calendar busy times, Make this my usual time</th><td class="no">No</td><td class="yes">Yes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section band-white">
+  <div class="wrap prose">
+    <h2 id="offline-access">Paid access without the internet</h2>
+    <p>Routiflex checks your purchase with Google Play on your phone. It never sends it to a server of its own. Because you may be offline for long stretches, access does not depend on a constant connection.</p>
+    <h3>Yearly</h3>
+    <ul>
+      <li>Stays unlocked offline for up to <strong>{{offlineDays}} days</strong>, counted from the last time Google Play confirmed the subscription <em>while the phone was online</em>.</li>
+      <li>Answers Google Play gives while the phone is offline (from its own cache) never extend that period.</li>
+      <li>From 30 days before the period runs out, Today shows a quiet reminder (at 30, 14, 7, 3 and 1 days) to connect once so Google Play can confirm it.</li>
+      <li>Cancelling automatic renewal does not end access early: it continues until the end of the time you paid for.</li>
+      <li>When the subscription really has ended (it expired, or was refunded and revoked), access is removed only after Google Play says so in <strong>two online checks at least a day apart</strong>. A single answer, or Google Play being unavailable, never locks you out.</li>
+    </ul>
+    <h3>Lifetime</h3>
+    <ul>
+      <li>Once confirmed, lifetime access stays unlocked indefinitely, without the internet and when Google Play can't be reached.</li>
+      <li>It ends only if Google Play reports, in two online checks at least a day apart, that the purchase is no longer owned, for example after a refund that revokes it.</li>
+    </ul>
+    <p class="note">The free features never depend on a purchase check.</p>
+
+    <h2 id="trial">The {{trialDays}}-day trial</h2>
+    <ul>
+      <li>Starts the first time you open Routiflex, with the exact end date shown in the app.</li>
+      <li>No card, no sign-up and no automatic charge. When it ends, you choose whether to buy.</li>
+      <li>The trial is kept on your phone only.</li>
+    </ul>
+
+    <h2 id="buying">Buying, restoring and cancelling</h2>
+    <ul>
+      <li><strong>Buy</strong> from Today's trial line, <span class="ui">Settings</span> &gt; <span class="ui">Purchase</span>, or any locked feature. Google Play handles the payment; Routiflex and Vantage Data Media never see your payment details.</li>
+      <li><strong>Restore</strong> on a new phone or after reinstalling: use the same Google account and tap <span class="ui">Restore purchases</span>.</li>
+      <li><strong>Cancel</strong> a yearly subscription in Google Play, from <span class="ui">Manage subscription</span> in the app or <a href="{{cfg.links.playSubscriptions}}" rel="noopener">your Google Play subscriptions</a>. Uninstalling does not cancel it.</li>
+      <li><strong>Refunds</strong> are handled by Google Play under its refund policy.</li>
+    </ul>
+    <p>Routiflex has no other payment system and never asks for card details on this site.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="cta on-dark">
+      {{> logo}}
+      <div><h2>Questions about a purchase?</h2><p>See subscription help, or email <a href="mailto:{{cfg.site.supportEmail}}">{{cfg.site.supportEmail}}</a>.</p></div>
+      <div><a class="btn btn-gold" href="/help/#purchases">Subscription help</a></div>
+    </div>
+  </div>
+</section>

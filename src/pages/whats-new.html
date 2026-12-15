@@ -1,0 +1,30 @@
+<!--meta {
+  "path": "/whats-new/",
+  "title": "What's new – Routiflex release history",
+  "description": "The Routiflex release history: what changed in each version, from 1.1.0 to the 1.4.5 launch candidate, and what is being considered next.",
+  "crumbs": [["What's new", "/whats-new/"]],
+  "priority": "0.6"
+} -->
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">What's new</p>
+    <h1>Release history</h1>
+    <p class="lede">Routiflex is not on Google Play yet. These are the versions built and tested so far, newest first. Version {{cfg.app.version}} is the one prepared for closed testing and the public launch.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <h2 class="visually-hidden">Versions</h2>
+    {{> releases}}
+  </div>
+</section>
+
+<section class="section band-white">
+  <div class="wrap prose">
+    <h2>Being considered</h2>
+    <p>These are ideas, not promises. Nothing here is available yet, and there are no dates.</p>
+    <ul>{{> planned}}</ul>
+    <p>Have a suggestion? Email <a href="mailto:{{cfg.site.supportEmail}}">{{cfg.site.supportEmail}}</a>.</p>
+  </div>
+</section>

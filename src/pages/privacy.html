@@ -1,0 +1,38 @@
+<!--meta {
+  "path": "/privacy/",
+  "title": "Privacy policy",
+  "description": "The Routiflex privacy policy: what the app keeps on your phone, when anything leaves it, Google Play Billing, how to delete your data, and how this website handles visits.",
+  "crumbs": [["Privacy", "/privacy/"]],
+  "priority": "0.6",
+  "bodyClass": "page-privacy"
+} -->
+<section class="page-hero is-compact">
+  <div class="wrap prose">
+    <p class="eyebrow">Privacy</p>
+    <h1>Privacy policy</h1>
+    <p class="lede">Routiflex for Android, by Vantage Data Media. Effective {{> policy_effective}}.</p>
+    <div class="callout">
+      <p><strong>The official policy</strong> is published at <a href="{{cfg.links.privacyPolicy}}" rel="noopener">nze-jerry.github.io/routiflex-privacy</a>. That address stays the authoritative version; it is the one Google Play and the app link to. The text below is an exact copy of it, checked against the published page before every update of this site (last copied {{> policy_fetched}}). If the two ever differ, the official page applies.</p>
+      <p>To delete your data, see <a href="#delete">How long data stays and how to delete it</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap prose policy">
+{{> official_policy}}
+  </div>
+</section>
+
+<section class="section band-white" id="this-site">
+  <div class="wrap prose">
+    <h2>About routiflex.pages.dev</h2>
+    <p>The policy above covers the app and its official policy page. This website, <strong>routiflex.pages.dev</strong>, works the same way:</p>
+    <ul>
+      <li><strong>No cookies, no analytics, no trackers, no advertising</strong> and no third-party scripts. Fonts, images and code are served from this site itself.</li>
+      <li><strong>No forms.</strong> The site does not collect personal information. The guide search runs in your browser; what you type is not sent anywhere.</li>
+      <li><strong>Hosting.</strong> The site is hosted on Cloudflare Pages. Like any web host, Cloudflare receives your IP address and browser details when you open a page, to deliver it and protect the service, under <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>. Cloudflare also asks browsers to report network connection errors to it (Network Error Logging). Vantage Data Media has not turned on any Cloudflare analytics for this site.</li>
+      <li><strong>Email.</strong> If you write to <a href="mailto:{{cfg.site.supportEmail}}">{{cfg.site.supportEmail}}</a>, we use your message only to answer it, as the policy above describes.</li>
+    </ul>
+  </div>
+</section>

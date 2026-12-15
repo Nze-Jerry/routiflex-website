@@ -1,0 +1,151 @@
+<!--meta {
+  "path": "/help/",
+  "title": "Help and support",
+  "description": "Routiflex help: getting started, alarms that don't ring, notification permissions, battery settings, subscriptions, restoring purchases, backups, privacy and deleting your data.",
+  "crumbs": [["Help", "/help/"]],
+  "priority": "0.7",
+  "faqSchema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "Do I need the internet or an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Routiflex works offline and has no account. Your routines, history and diary stay on your phone. It goes online for Google Play purchases."}},
+      {"@type": "Question", "name": "My alarm did not ring. What should I check?", "acceptedAnswer": {"@type": "Answer", "text": "Allow notifications and exact alarms for Routiflex. In the phone's settings, set Routiflex's battery use to Unrestricted (Samsung: Settings > Apps > Routiflex > Battery). Check that Do not disturb allows alarms."}},
+      {"@type": "Question", "name": "How do I restore a purchase or move to a new phone?", "acceptedAnswer": {"@type": "Answer", "text": "Use the same Google account and tap Restore purchases on the purchase page. To bring your data, open Settings > Backup and export: save a backup, or move it to the other phone over Wi-Fi."}},
+      {"@type": "Question", "name": "How do I delete my data?", "acceptedAnswer": {"@type": "Answer", "text": "Settings > Backup and export > Erase my personal data removes your routines, history, diary and settings. Uninstalling Routiflex removes all of its data on the phone."}}
+    ]
+  }
+} -->
+<section class="page-hero is-compact">
+  <div class="wrap">
+    <p class="eyebrow">Help and support</p>
+    <h1>How can we help?</h1>
+    <p class="lede">Answers to the questions people ask most, checked against Routiflex {{cfg.app.version}}. For anything else, email <a href="mailto:{{cfg.site.supportEmail}}">{{cfg.site.supportEmail}}</a>.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <nav class="help-grid" aria-label="Help topics">
+      <a href="#getting-started">{{> icon play}}<div><strong>Getting started</strong><span>Your first routine in a few minutes</span></div></a>
+      <a href="#alarms">{{> icon bell}}<div><strong>Alarm troubleshooting</strong><span>When an alarm is late or silent</span></div></a>
+      <a href="#notifications">{{> icon sparkle}}<div><strong>Notification permissions</strong><span>What to allow, and why</span></div></a>
+      <a href="#battery">{{> icon battery}}<div><strong>Battery settings</strong><span>Keep alarms and timers on time</span></div></a>
+      <a href="#purchases">{{> icon star}}<div><strong>Subscriptions</strong><span>Trial, buying, cancelling, offline</span></div></a>
+      <a href="#restore">{{> icon transfer}}<div><strong>Restore a purchase</strong><span>New phone or reinstall</span></div></a>
+      <a href="#backup">{{> icon backup}}<div><strong>Backup and recovery</strong><span>Save, restore and move phones</span></div></a>
+      <a href="#privacy">{{> icon shield}}<div><strong>Privacy questions</strong><span>What stays on your phone</span></div></a>
+      <a href="#delete">{{> icon lock}}<div><strong>Delete your data</strong><span>On the phone and in copies</span></div></a>
+    </nav>
+  </div>
+</section>
+
+<div class="wrap prose">
+
+<section class="help-section" id="getting-started">
+  <h2>Getting started</h2>
+  <ol>
+    <li>Open Routiflex. The welcome screen offers to plan a first routine or set an alarm or reminder. Your {{trialDays}}-day trial starts now, with no sign-up.</li>
+    <li>Choose a starter in the Library, such as <span class="ui">Before work</span>, or tap <span class="ui">+</span> &gt; <span class="ui">New routine</span>. Add steps, give some a short version and mark the essentials.</li>
+    <li>Back on Today, tap <span class="ui">Start routine</span>. Running late? Tap <span class="ui">Adjust time</span> first.</li>
+    <li>Set a wake-up alarm on the <span class="ui">Reminders</span> tab, and link it to your morning routine if you like.</li>
+  </ol>
+  <p>The <a href="/guide/getting-started/">user guide</a> walks through every screen.</p>
+</section>
+
+<section class="help-section" id="alarms">
+  <h2>My alarm did not ring, or rang late</h2>
+  <p>Routiflex alarms ring over the lock screen, offline and after a restart, but Android needs a few permissions for that. Routiflex shows a warning on the alarm when one is missing. Check, in this order:</p>
+  <ol>
+    <li><strong>Notifications are allowed</strong> for Routiflex. Without them the alarm screen cannot appear while the phone is locked.</li>
+    <li><strong>Exact alarms are allowed.</strong> Without them, Android may deliver alarms several minutes late. Tap <span class="ui">Allow exact alarms</span> on the warning, or find <em>Alarms and reminders</em> in the phone's app settings.</li>
+    <li><strong>Full-screen alarms are allowed</strong> (Android 14 and later), so the alarm screen can open over the lock screen.</li>
+    <li><strong>Battery use is Unrestricted</strong>: see <a href="#battery">Battery settings</a>.</li>
+    <li><strong>Alarm volume is up</strong>, and Do not disturb allows alarms.</li>
+  </ol>
+  <p>To snooze, tap the snooze button on the ringing screen, or press a volume button. If the volume is already at its highest (or lowest), that volume button may not register, so use the on-screen button.</p>
+</section>
+
+<section class="help-section" id="notifications">
+  <h2>Notification permissions</h2>
+  <p>Routiflex asks for notifications when you first set something that needs them. They are used for:</p>
+  <ul>
+    <li>alarms and the ringing screen over the lock screen;</li>
+    <li>water, medication and routine reminders;</li>
+    <li>the ongoing notice that shows a running routine's step countdown.</li>
+  </ul>
+  <p>If you turned them off, open your phone's <em>Settings &gt; Apps &gt; Routiflex &gt; Notifications</em> and turn them on. Medication names are hidden on the lock screen unless you choose to show them in that reminder's settings.</p>
+</section>
+
+<section class="help-section" id="battery">
+  <h2>Battery optimisation</h2>
+  <p>Some phones pause apps in the background to save battery, which can delay alarms, reminders and step sounds. Set Routiflex's battery use to <strong>Unrestricted</strong>:</p>
+  <ul>
+    <li><strong>Samsung:</strong> Settings &gt; Apps &gt; Routiflex &gt; Battery &gt; Unrestricted.</li>
+    <li><strong>Google Pixel and most others:</strong> Settings &gt; Apps &gt; Routiflex &gt; App battery usage &gt; Unrestricted.</li>
+  </ul>
+  <p class="note">Menu names vary by phone and Android version. Search your phone's settings for "battery" if you can't find it.</p>
+</section>
+
+<section class="help-section" id="purchases">
+  <h2>Subscriptions and the trial</h2>
+  <ul>
+    <li><strong>When the trial ends</strong>, nothing is deleted. Alarms, water and medication reminders, check-ins, habits, your history and backups stay free. Planning and starting routines, the week planner, walks and card games need yearly or lifetime access. <a href="/pricing/">Pricing</a>.</li>
+    <li><strong>Cancelling</strong> a yearly subscription: <span class="ui">Settings</span> &gt; <span class="ui">Purchase</span> &gt; <span class="ui">Manage subscription</span> opens Google Play, or use <a href="{{cfg.links.playSubscriptions}}" rel="noopener">Google Play subscriptions</a>. You keep full access until the paid period ends. Uninstalling does not cancel it.</li>
+    <li><strong>Offline:</strong> yearly access stays unlocked for up to {{offlineDays}} days from Google Play's last online confirmation; lifetime stays unlocked. Today reminds you to connect if a check is due. <a href="/pricing/#offline-access">How offline access works</a>.</li>
+    <li><strong>Refunds</strong> go through Google Play.</li>
+  </ul>
+</section>
+
+<section class="help-section" id="restore">
+  <h2>Restore a purchase</h2>
+  <ol>
+    <li>Sign in to Google Play with the account you bought with.</li>
+    <li>Open Routiflex &gt; <span class="ui">Settings</span> &gt; <span class="ui">Restore purchases</span>.</li>
+    <li>You should see <q>Your purchase is restored.</q> If it says no purchase was found, check that the same Google account is active in Google Play.</li>
+  </ol>
+  <p>A purchase is never stored in a backup or transfer. It comes from Google Play on each phone.</p>
+</section>
+
+<section class="help-section" id="backup">
+  <h2>Backup and recovery</h2>
+  <ul>
+    <li><strong>Back up:</strong> <span class="ui">Settings</span> &gt; <span class="ui">Backup and export</span> &gt; <span class="ui">Back up now</span>. Choose a password of at least 10 characters and where to save the file. Keep the password safe: without it, nobody, including us, can open the backup.</li>
+    <li><strong>Restore:</strong> <span class="ui">Restore from a backup</span>, pick the file and enter its password. You see what the backup holds before anything is replaced. A wrong password or damaged file changes nothing.</li>
+    <li><strong>Move to a new phone:</strong> restore a backup there, or send your records over Wi-Fi: both phones on the same Wi-Fi or hotspot, then scan the QR code or type the 8-digit code.</li>
+  </ul>
+  <p class="note">Android's automatic cloud backup is off for Routiflex, so a new phone does not get your data unless you bring a backup or transfer it.</p>
+</section>
+
+<section class="help-section" id="privacy">
+  <h2>Privacy questions</h2>
+  <ul>
+    <li><strong>Where is my data?</strong> On your phone. There is no account and no Routiflex server.</li>
+    <li><strong>Does Routiflex use the internet?</strong> For Google Play purchases, and for Wi-Fi transfers between your own phones on your local network. Links open in your browser or Google Play.</li>
+    <li><strong>Does anything go to Google?</strong> Google Play's billing library, required for purchases, sends Google technical diagnostics about its own operation. Routiflex does not add your routines, diary or health records to it.</li>
+  </ul>
+  <p>Read the <a href="{{cfg.links.privacyPolicy}}" rel="noopener">official privacy policy</a>.</p>
+</section>
+
+<section class="help-section" id="delete">
+  <h2>Delete your data</h2>
+  <ul>
+    <li><span class="ui">Settings</span> &gt; <span class="ui">Backup and export</span> &gt; <span class="ui">Erase my personal data</span> removes routines, history, diary entries, reminders, workouts, saved words and settings. It keeps your purchase and trial dates.</li>
+    <li>Uninstalling Routiflex, or clearing its storage, removes all of its data on the phone.</li>
+    <li>Delete backups, exports and transferred copies wherever you saved them.</li>
+    <li>We hold no copy of your records, so we cannot recover or erase them remotely. If you emailed us, ask and we will delete your emails.</li>
+  </ul>
+  <p>Full details: <a href="{{cfg.links.privacyPolicyDelete}}" rel="noopener">How long data stays and how to delete it</a> in the official policy.</p>
+</section>
+
+<section class="help-section" id="contact">
+  <h2>Contact support</h2>
+  <div class="card contact-card">
+    <div>
+      <p><strong>Email <a href="mailto:{{cfg.site.supportEmail}}">{{cfg.site.supportEmail}}</a></strong></p>
+      <p class="note">Tell us your phone model, Android version and Routiflex version (Settings &gt; About). Please don't send diary entries, health information, passwords or backup files.</p>
+    </div>
+    <a class="btn btn-primary" href="mailto:{{cfg.site.supportEmail}}?subject=Routiflex%20support">{{> icon mail}}Email support</a>
+  </div>
+</section>
+
+</div>

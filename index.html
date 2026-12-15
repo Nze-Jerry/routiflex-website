@@ -3,30 +3,318 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Routiflex | Flexible routines for Android</title>
-<meta name="description" content="Plan routines that adapt to your day. Routiflex is an offline routine planner for Android by Vantage Data Media.">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#faf8f1;color:#123443;font:1.08rem/1.55 system-ui,sans-serif}
-.wrap{max-width:1100px;padding:0 6%;margin:auto;min-height:100svh;display:flex;flex-direction:column}
-header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.7rem 0}
-header{font-size:1.5rem;font-weight:750;letter-spacing:-.04em}
-small{background:#d6f3e7;font-size:.85rem;padding:.45rem 1rem;border-radius:2rem;letter-spacing:0}
-main{margin:auto 0;padding:4rem 0}
-h1{font-size:clamp(2.9rem,8vw,6rem);letter-spacing:-.065em;line-height:1.03;margin:.3em 0}
-em{color:#136353;font-style:normal}
-p{max-width:48ch;font-size:clamp(1.1rem,2vw,1.35rem)}
-strong{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase}
-footer{border-top:1px solid #b6cbc5;font-size:.95rem}
-a{color:inherit;text-underline-offset:4px}
-</style>
+<title>Routiflex – Flexible routine planner for Android, offline and private</title>
+<meta name="description" content="Routiflex is a flexible daily routine planner for Android. When your morning shrinks, it keeps the essentials and shows what still fits. Offline, no account, no ads.">
+<link rel="canonical" href="https://routiflex.pages.dev/">
+<meta name="theme-color" content="#123F43">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/routiflex-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=af580c3aa0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Routiflex">
+<meta property="og:title" content="Routiflex – Flexible routine planner for Android, offline and private">
+<meta property="og:description" content="Routiflex is a flexible daily routine planner for Android. When your morning shrinks, it keeps the essentials and shows what still fits. Offline, no account, no ads.">
+<meta property="og:url" content="https://routiflex.pages.dev/">
+<meta property="og:image" content="https://routiflex.pages.dev/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Routiflex: flexible routines for Android, offline and private.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Routiflex","operatingSystem":"Android 7.0 or later","applicationCategory":"ProductivityApplication","softwareVersion":"1.4.5","description":"A flexible routine planner for Android that adapts when your day changes. Works offline, with no account and no ads.","url":"https://routiflex.pages.dev/","image":"https://routiflex.pages.dev/assets/img/routiflex-icon-512.png","inLanguage":["en","es","ar"],"author":{"@type":"Organization","name":"Vantage Data Media"},"publisher":{"@type":"Organization","name":"Vantage Data Media"}}</script>
+<script src="/assets/js/site.js?v=e80767a426" defer></script>
 </head>
-<body><div class="wrap">
-<header>Routiflex <small>Coming soon</small></header>
-<main>
-<strong>Offline routine planner for Android</strong>
-<h1>Plans changed?<br><em>Keep the essentials.</em></h1>
-<p>Set the time you need to finish. Routiflex lets you preview a shorter routine and keep the steps that matter, even when your shift starts early.</p>
+<body class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/" aria-label="Routiflex home"><svg class="logo-mark" width="36" height="36" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#123F43"/><path d="M590.780,217.988 A304.384,304.384 0 1 0 806.012,590.780" fill="none" stroke="#FFD27A" stroke-width="126.208" stroke-linecap="round"/><circle cx="512" cy="512" r="81.664" fill="#FFD27A"/></svg><span>Routiflex</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-open"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="menu-close"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span class="menu-label">Menu</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul><li><a href="/features/">Features</a></li><li><a href="/how-it-works/">How it works</a></li><li><a href="/screenshots/">Screenshots</a></li><li><a href="/guide/">User guide</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/help/">Help</a></li></ul>
+      <a class="btn btn-primary btn-sm nav-cta" href="/download/">Coming soon</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero on-dark">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Flexible routine planner for Android</p>
+      <h1>Life changes.<br><em>Your routine can too.</em></h1>
+      <p class="lede">Plan your day, adjust when things change and keep moving with routines that fit the time you actually have. When 35 minutes becomes 12, Routiflex keeps the essentials and shows you the rest before anything changes.</p>
+      <div class="btn-row">
+        <span class="btn btn-store btn-lg is-soon" role="note"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg><span><small>Android</small>Coming soon to Google Play</span></span>
+        <a class="btn btn-ghost" href="/how-it-works/">See how it works</a>
+      </div>
+      <p class="hero-status">Not on Google Play yet. When it launches, this site will link to the official listing. Please don't install Routiflex from other sources.</p>
+      <ul class="hero-points">
+        <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0M5 12.5a10 10 0 0 1 5-2.6M14.5 10a10 10 0 0 1 4.5 2.5M2 8.8a15 15 0 0 1 4-2.6M11 5.1A15 15 0 0 1 22 8.8"/><circle cx="12" cy="20" r="1"/></svg>Works offline</li>
+        <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>No account, no ads</li>
+        <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>Alarms and reminders free forever</li>
+      </ul>
+    </div>
+    <div class="hero-devices">
+      <div class="device device-phone"><img class="" src="/assets/shots/p-adjust-720.webp" srcset="/assets/shots/p-adjust-360.webp 360w, /assets/shots/p-adjust-720.webp 720w" sizes="(min-width: 960px) 300px, 62vw" width="720" height="1600" alt="Adjust time preview for 25 minutes: essential steps stay, Gentle stretch is shortened, Breakfast is left out. Nothing is saved until you accept." loading="lazy" decoding="async"></div>
+      <div class="device device-phone back"><img class="plain-shot" src="/assets/shots/p-today-720.webp" srcset="/assets/shots/p-today-360.webp 360w, /assets/shots/p-today-720.webp 720w" sizes="(min-width: 960px) 360px, 80vw" width="720" height="1600" alt="The Today screen: Morning Reset up next with its finish-by time, Start routine and Adjust time, the trial line, the next reminder and shortcuts. On the emulator it says there is no step counter." loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust" aria-label="Routiflex at a glance">
+  <div class="wrap">
+    <ul>
+      <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>Your records stay on your phone</li>
+      <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0M5 12.5a10 10 0 0 1 5-2.6M14.5 10a10 10 0 0 1 4.5 2.5M2 8.8a15 15 0 0 1 4-2.6M11 5.1A15 15 0 0 1 22 8.8"/><circle cx="12" cy="20" r="1"/></svg>Everyday use needs no internet</li>
+      <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>English, Spanish and Arabic</li>
+      <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M12 14.5l-3 6.5M12 14.5l3 6.5"/></svg>Large text and TalkBack ready</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why Routiflex</p>
+      <h2>Most planners assume the day goes to plan. Yours probably doesn't.</h2>
+      <p class="lede">A late night, an early shift, a call that runs over. Routiflex is built for those days: you tell it how much time you really have, and it works out what still fits, what can be shorter and what can wait.</p>
+    </div>
+    <div class="feature-grid"><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><h3>Full and short routines </h3><p>Build routines from steps. Give each step a full and a short version, and mark the essentials that must always happen.</p><a class="card-link" href="/features/#routines">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Adjust time </h3><p>Say how long you really have. Routiflex keeps the essentials, uses short versions and shows the plan before anything changes.</p><a class="card-link" href="/features/#adjust-time">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4h10v17M4 21h16"/><circle cx="13" cy="12.5" r=".9"/></svg></div><h3>Help me leave on time </h3><p>Plan backwards from the moment you need to walk out of the door, and see how many minutes are left.</p><a class="card-link" href="/features/#leave-on-time">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4"/><rect x="8" y="7" width="8" height="10" rx="2"/></svg></div><h3>I have a gap </h3><p>Fifteen free minutes? See what from today still fits, in its full or short version, and get it done.</p><a class="card-link" href="/features/#gap">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><h3>Week planner and shifts </h3><p>Work days, shifts (overnight too), rotating rosters, protected rest days and weekly goals, each change with a preview and Undo.</p><a class="card-link" href="/features/#week-planner">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><h3>Wake-up alarms <span class="pill pill-free">Free</span></h3><p>Alarms that ring over the lock screen, after a restart and offline, with snooze, Skip next and an optional routine to start.</p><a class="card-link" href="/features/#alarms">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c3 4 6 7.3 6 10.5a6 6 0 0 1-12 0c0-3.2 3-6.5 6-10.5z"/></svg></div><h3>Water and medication reminders <span class="pill pill-free">Free</span></h3><p>Gentle drink-water reminders and medication reminders at the times you choose. Routiflex never gives dose advice.</p><a class="card-link" href="/features/#reminders">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>History and insights </h3><p>See the week in numbers, a month calendar and plain insights worked out on your phone from the last four weeks.</p><a class="card-link" href="/features/#history">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="feature-card"><div class="feature-ico"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Private by design <span class="pill pill-free">Free</span></h3><p>No account, no ads, no analytics and no Routiflex server. Your records stay on your phone and work offline.</p><a class="card-link" href="/features/#privacy">How it works<svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article></div>
+    <p class="btn-row mt"><a class="btn btn-ghost" href="/features/">All features <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<section class="section band-sage" id="try-adjust-time">
+  <div class="wrap">
+    <div class="demo" data-demo>
+      <div>
+        <p class="eyebrow">Try it here</p>
+        <h2>How much time do you have this morning?</h2>
+        <p class="lede">Move the slider. This is the <strong>Before work</strong> starter from the app, planned the way Routiflex plans it: essentials first, then short versions, then everything else by priority.</p>
+        <div class="demo-presets" role="group" aria-label="Quick choices">
+          <button type="button" class="chip" data-set="47">A normal morning</button>
+          <button type="button" class="chip" data-set="20">Woke up late</button>
+          <button type="button" class="chip" data-set="12">Only 12 minutes</button>
+          <button type="button" class="chip" data-set="9">Almost no time</button>
+        </div>
+        <p class="note mt-s">A simplified illustration that runs in your browser. In the app you also see the new finish time, and Undo restores the original plan while keeping your progress.</p>
+      </div>
+      <div class="demo-panel">
+        <h3>Before work</h3>
+        <p class="note">Full length 47 min · essentials alone 11 min</p>
+        <div class="demo-control">
+          <label for="demo-range">Time available <output for="demo-range">25 min</output></label>
+          <input id="demo-range" type="range" min="8" max="50" step="1" value="25">
+          <div class="demo-scale" aria-hidden="true"><span>8 min</span><span>50 min</span></div>
+        </div>
+        <ul class="demo-steps" aria-live="polite"></ul>
+        <p class="demo-total" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow">How Routiflex works</p>
+        <h2>Plan once. Adjust in seconds.</h2>
+        <ol class="steps-list">
+          <li><strong>Build a routine from steps.</strong> Start from a ready-made routine or your own. Give steps a short version and mark the essentials.</li>
+          <li><strong>Start it from Today.</strong> A step-by-step timer keeps going with the screen off, and an alarm can start the routine for you.</li>
+          <li><strong>When the day changes, say so.</strong> Adjust time, Help me leave on time, I have a gap or My shift changed show a preview first.</li>
+          <li><strong>Accept, or keep things as they were.</strong> Nothing is saved until you accept, and every change has Undo.</li>
+        </ol>
+        <a class="btn btn-primary" href="/how-it-works/">Real-life examples <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="split-media"><div class="device device-phone"><img class="" src="/assets/shots/p-running-720.webp" srcset="/assets/shots/p-running-360.webp 360w, /assets/shots/p-running-720.webp 720w" sizes="(min-width: 960px) 300px, 62vw" width="720" height="1600" alt="Morning Reset in progress: the current step with its elapsed and planned time, a warning that at this pace you finish 12 minutes after you need to leave, Help me leave on time, Pause, Adjust time and Done." loading="lazy" decoding="async"></div></div>
+    </div>
+
+    <div class="split reverse">
+      <div>
+        <p class="eyebrow">Weekly planning</p>
+        <h2>Shifts, rosters and rest days in one view</h2>
+        <p>Set work days and hours for the whole week, overnight shifts included. Use a rotating roster such as four on, four off. Protect rest days, give routines weekly goals and see each change previewed before it is applied.</p>
+        <ul class="ticks">
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>My shift changed moves routines to fit new hours</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Plan my week sets a week, or up to a year, at once</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Medication reminders and alarms never move by themselves</li>
+        </ul>
+        <a class="card-link" href="/features/#week-planner">More about the week planner <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="split-media"><div class="device device-tablet"><img class="" src="/assets/shots/t-week-1200.webp" srcset="/assets/shots/t-week-600.webp 600w, /assets/shots/t-week-1200.webp 1200w" sizes="(min-width: 960px) 560px, 90vw" width="1200" height="750" alt="The week planner on a tablet with weekly goals and the days of the week." loading="lazy" decoding="async"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section band-white">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Real days</p>
+      <h2>What Routiflex does when plans change</h2>
+    </div>
+    <div class="scenarios">
+      <article class="scenario"><p class="when">Woke up late</p><h3>35 minutes became 12</h3><p>Adjust time keeps the essentials, uses short versions and leaves out what can wait, then shows the new finish time.</p></article>
+      <article class="scenario"><p class="when">Early shift</p><h3>Out of the door by 6:40</h3><p>Help me leave on time plans backwards from when you leave and tells you how many minutes you have.</p></article>
+      <article class="scenario"><p class="when">15 free minutes</p><h3>A gap between things</h3><p>I have a gap lists what from today still fits, in full or short, and records it once when you are done.</p></article>
+      <article class="scenario"><p class="when">Low energy</p><h3>A lighter morning</h3><p>Check in with your energy. On a low day Routiflex offers a lighter version that still keeps the essential steps.</p></article>
+      <article class="scenario"><p class="when">New hours</p><h3>The shift moved</h3><p>Enter the new hours. See which routines still fit, which could be shorter and which could move, then apply or cancel.</p></article>
+      <article class="scenario"><p class="when">Every day</p><h3>Small habits that stick</h3><p>Tick habits from Today or the widget. The count starts again each week, so a missed day is just a missed day.</p></article>
+    </div>
+    <p class="btn-row mt"><a class="btn btn-ghost" href="/how-it-works/">See each situation step by step <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<section class="section band-teal on-dark" id="privacy">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Privacy first</p>
+      <h2>Your routines. Your data. Your control.</h2>
+      <p class="lede">Routiflex keeps your plans, history and diary on your phone. There is no account to create and no Routiflex server to send them to.</p>
+    </div>
+    <div class="privacy-grid">
+      <div class="privacy-item"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0M5 12.5a10 10 0 0 1 5-2.6M14.5 10a10 10 0 0 1 4.5 2.5M2 8.8a15 15 0 0 1 4-2.6M11 5.1A15 15 0 0 1 22 8.8"/><circle cx="12" cy="20" r="1"/></svg><h3>Offline first</h3><p>Planning, running routines, alarms and reminders all work without an internet connection. Routiflex goes online for Google Play purchases.</p></div>
+      <div class="privacy-item"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>No ads, no analytics</h3><p>No advertising, no analytics service and no behavioural tracking in the app. Google Play's own billing library sends Google technical diagnostics; the privacy policy explains what.</p></div>
+      <div class="privacy-item"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><h3>Encrypted when it leaves</h3><p>Backups are encrypted with your password, and phone-to-phone transfers are end-to-end encrypted over your own Wi-Fi.</p></div>
+    </div>
+    <p class="note mt">No app can promise perfect security, and Routiflex doesn't. It uses standard, well-reviewed cryptography and keeps as little as possible. Read the <a href="https://nze-jerry.github.io/routiflex-privacy/" rel="noopener">official privacy policy</a> or <a href="/privacy/">privacy on this site</a>.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Screenshots</p>
+      <h2>On phones, foldables and tablets</h2>
+      <p class="lede">Real screens from Routiflex 1.4.5, with made-up example data.</p>
+    </div>
+    <div class="split align-end">
+      <div class="split-media"><div class="device device-fold"><img class="" src="/assets/shots/f-today-1080.webp" srcset="/assets/shots/f-today-540.webp 540w, /assets/shots/f-today-1080.webp 1080w" sizes="(min-width: 960px) 420px, 80vw" width="1080" height="1120" alt="The Today screen on an unfolded foldable phone, with the side rail on the left and the shortcuts in one row." loading="lazy" decoding="async"></div></div>
+      <div class="split-media"><div class="device device-phone"><img class="" src="/assets/shots/p-history-720.webp" srcset="/assets/shots/p-history-360.webp 360w, /assets/shots/p-history-720.webp 720w" sizes="(min-width: 960px) 300px, 62vw" width="720" height="1600" alt="History for last week: finished in full and short, active time, a bar a day, the walks summary and a month calendar marking each day." loading="lazy" decoding="async"></div></div>
+    </div>
+    <p class="btn-row center mt-l"><a class="btn btn-primary" href="/screenshots/">Open the gallery <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<section class="section band-sage" id="pricing">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Pricing</p>
+      <h2>Free where it matters. One price for the full planner.</h2>
+      <p class="lede">Start with 7 days of full access. No card needed, no automatic charge. Wake-up alarms, water and medication reminders stay free forever.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Free</h3>
+        <p class="price price-tba">Always free</p>
+        <ul class="ticks">
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Wake-up alarms</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Drink water and medication reminders</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Habits, check-ins and your history</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Backup, export and transfer</li>
+        </ul>
+      </article>
+      <article class="plan is-featured">
+        <h3>Yearly</h3>
+        <p class="price price-tba">Subscription · price shown at launch</p>
+        <ul class="ticks">
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>The complete planner</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Renews each year; cancel any time in Google Play</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Up to 183 days offline between checks</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>Lifetime</h3>
+        <p class="price price-tba">One-time purchase · price shown at launch</p>
+        <ul class="ticks">
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>The complete planner</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Pay once and keep it</li>
+          <li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Stays unlocked offline</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note text-center mt-s">Prices will be shown here when Routiflex launches. Google Play always shows the price for your country, in your currency, before you confirm. <a href="/pricing/">Full pricing details</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Questions</p>
+      <h2>Frequently asked</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Do I need the internet or an account?</summary><div><p>No. Routiflex works offline and has no account. Your routines, history and diary stay on your phone. It goes online for Google Play purchases.</p></div></details>
+      <details><summary>What happens when the 7-day trial ends?</summary><div><p>Nothing is deleted. Wake-up alarms, water and medication reminders, check-ins, habits, your history and backups stay free. Planning and starting routines, the week planner, walks and card games need yearly or lifetime access from Google Play.</p></div></details>
+      <details><summary>Will my alarm ring if the phone is locked or offline?</summary><div><p>Yes. Alarms ring over the lock screen, in airplane mode, with the app closed and after a restart. Allow notifications and exact alarms for Routiflex, and set its battery use to Unrestricted. <a href="/help/#alarms">Alarm troubleshooting</a>.</p></div></details>
+      <details><summary>Does Routiflex give medical advice?</summary><div><p>No. Medication reminders remind you at the times you set. Routiflex does not give dose or medical advice.</p></div></details>
+      <details><summary>Is there an iPhone or Windows version?</summary><div><p>Routiflex is for Android. There is no iPhone version, and a Windows edition is not planned for a set date.</p></div></details>
+      <details><summary>When is Routiflex available?</summary><div><p>Routiflex 1.4.5 is going to closed testing on Google Play first. This site will link to the official listing as soon as it is public.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="cta on-dark" id="download">
+      <svg class="logo-mark" width="40" height="40" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#123F43"/><path d="M590.780,217.988 A304.384,304.384 0 1 0 806.012,590.780" fill="none" stroke="#FFD27A" stroke-width="126.208" stroke-linecap="round"/><circle cx="512" cy="512" r="81.664" fill="#FFD27A"/></svg>
+      <div>
+        <h2>Routines that fit the time you actually have</h2>
+        <p>Not on Google Play yet. When it launches, this site will link to the official listing. Please don't install Routiflex from other sources.</p>
+      </div>
+      <div><span class="btn btn-store btn-lg is-soon" role="note"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg><span><small>Android</small>Coming soon to Google Play</span></span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="more-apps" aria-labelledby="more-apps-title">
+  <div class="wrap">
+    <div class="more-apps-head">
+      <p class="eyebrow">More apps by Vantage Data Media</p>
+      <h2 id="more-apps-title">Two apps. One commitment to privacy.</h2>
+      <p class="lede">Routiflex helps you manage your time. Qash Compass helps you manage your money. Both are designed to give you greater control over your personal information and independence from constant internet connectivity.</p>
+    </div>
+    <div class="app-card">
+      <div class="app-card-text">
+        <div class="app-id"><img src="/assets/img/apps/qash-compass-icon-192.png" width="56" height="56" alt="" loading="lazy" decoding="async"><div><h3>Qash Compass</h3><p class="app-tag">Your finances. Your control.</p></div></div>
+        <p>Qash Compass helps you manage income, expenses, savings, loans and financial goals while keeping your financial records stored locally. Built for people who value simplicity, independence and privacy.</p>
+        <ul class="ticks"><li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Income and expense tracking</li><li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dashboards and reports by category and month</li><li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Savings goals and bills in Today&#x27;s Compass</li><li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Loans with repayment plans</li><li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Receipts read on your own device</li><li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Works offline, records stored locally</li><li><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No adverts, no account, no bank connection</li></ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9PB5BHDLNRMC" rel="noopener"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Microsoft Store</a>
+          <a class="btn btn-ghost" href="https://qash-compass.pages.dev/" rel="noopener">Visit website</a>
+          <span class="pill pill-muted">Google Play: coming soon</span>
+        </div>
+      </div>
+      <figure class="app-card-shot">
+        <div class="device device-laptop"><img src="/assets/img/apps/qash-compass-dashboard.webp" srcset="/assets/img/apps/qash-compass-dashboard-small.webp 683w, /assets/img/apps/qash-compass-dashboard.webp 1366w" sizes="(min-width: 960px) 520px, 90vw" width="1366" height="768" alt="Qash Compass 3.4.1 on Windows: the dashboard with money available, wallets and recent records, shown with invented sample data." loading="lazy" decoding="async"></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer><span>Vantage Data Media</span><a href="https://nze-jerry.github.io/routiflex-privacy/">Privacy policy</a></footer>
-</div></body></html>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="/" aria-label="Routiflex home"><svg class="logo-mark" width="36" height="36" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#123F43"/><path d="M590.780,217.988 A304.384,304.384 0 1 0 806.012,590.780" fill="none" stroke="#FFD27A" stroke-width="126.208" stroke-linecap="round"/><circle cx="512" cy="512" r="81.664" fill="#FFD27A"/></svg><span>Routiflex</span></a>
+        <p>Your routines. Your data. Your control.</p>
+        <p class="foot-small">Flexible routines for Android. Works offline, with no account and no ads.</p>
+      </div>
+      <div class="foot-cols"><div><h2 class="foot-h">Routiflex</h2><ul><li><a href="/features/">Features</a></li><li><a href="/how-it-works/">How it works</a></li><li><a href="/screenshots/">Screenshots</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/download/">Download</a></li></ul></div><div><h2 class="foot-h">Support</h2><ul><li><a href="/guide/">User guide</a></li><li><a href="/help/">Help and support</a></li><li><a href="/whats-new/">What&#x27;s new</a></li><li><a href="/about/">About</a></li></ul></div><div><h2 class="foot-h">Privacy</h2><ul><li><a href="/privacy/">Privacy on this site</a></li><li><a href="https://nze-jerry.github.io/routiflex-privacy/" rel="noopener">Official privacy policy</a></li><li><a href="https://nze-jerry.github.io/routiflex-privacy/#delete" rel="noopener">Delete your data</a></li></ul></div><div><h2 class="foot-h">More apps</h2><ul><li><a href="https://qash-compass.pages.dev/" rel="noopener">Qash Compass</a></li></ul></div></div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 <span class="dev-name">Vantage Data Media</span>. Routiflex 1.4.5. No cookies, no trackers, no analytics on this site.</p>
+      <p><a href="mailto:vantagedatamedia@gmail.com">vantagedatamedia@gmail.com</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

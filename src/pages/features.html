@@ -1,0 +1,293 @@
+<!--meta {
+  "path": "/features/",
+  "title": "Features – daily routine planner that adapts",
+  "description": "Every Routiflex feature: full and short routines, Adjust time, Help me leave on time, I have a gap, week planner with shifts and rosters, free alarms and reminders, diary, backups and more.",
+  "crumbs": [["Features", "/features/"]],
+  "priority": "0.9",
+  "appSchema": false
+} -->
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Features</p>
+    <h1>Everything in Routiflex {{cfg.app.version}}</h1>
+    <p class="lede">A routine planner, a set of free alarms and reminders, and a private record of how your days went. Every feature below is in the current app; nothing here is a promise for later.</p>
+  </div>
+</section>
+
+<nav class="feature-nav" aria-label="Feature groups">
+  <div class="wrap">
+    <ul>
+      <li><a href="#plan">Plan</a></li>
+      <li><a href="#changes">When the day changes</a></li>
+      <li><a href="#week">Week and shifts</a></li>
+      <li><a href="#alarms">Alarms and reminders</a></li>
+      <li><a href="#wellbeing">Wellbeing</a></li>
+      <li><a href="#data">Privacy and your data</a></li>
+      <li><a href="#extras">Widget, calendar and languages</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<h2 class="group-title" id="plan">Plan your routines</h2>
+
+<section class="feature-block" id="routines">
+  <div class="split">
+    <div>
+      <h2>Full and short routines</h2>
+      <p>A routine is a list of steps in order, each with a length. Give a step a <strong>short version</strong> (a 10-minute wash becomes a 6-minute quick wash), mark the <strong>essentials</strong> that must always happen, and set a priority for the rest.</p>
+      <p>Schedule a routine by time, weekday, kind of day (work, rest, class) and place. Add a start reminder, choose how step changes are signalled (sound, vibration, the step's name spoken aloud, or silent), and add steps that wait for something, like the kettle.</p>
+      <div class="what">
+        <div><strong>Problem it solves</strong>A fixed list breaks the first time you are late.</div>
+        <div><strong>How it helps</strong>Routiflex knows what can shrink and what can't.</div>
+        <div><strong>Also</strong>Duplicate, archive or delete a routine; past runs stay in History.</div>
+      </div>
+    </div>
+    <div class="split-media">{{> device p-routine kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="templates">
+  <div class="split reverse">
+    <div>
+      <h2>Starters and common tasks</h2>
+      <p>The Library has ready-made routines that work offline: <span class="ui">13-minute morning</span>, <span class="ui">Before work</span>, <span class="ui">After work</span>, <span class="ui">Evening reset</span>, <span class="ui">After a night shift</span>, <span class="ui">Study session</span> and more. Each becomes your own copy to rename, reorder, shorten or trim.</p>
+      <p><span class="ui">Common tasks</span> lists everyday tasks in categories, each with how long it usually takes. Pick a few, see a live total, mark the essentials and save them as a routine or add them to today.</p>
+    </div>
+    <div class="split-media">{{> device p-library kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="running">
+  <div class="split">
+    <div>
+      <h2>Running routine timers</h2>
+      <p>Start a routine and Routiflex times each step, with <span class="ui">Pause</span>, <span class="ui">Done</span>, skip and <span class="ui">Give this step 5 more min</span>, showing the new finish time as you go.</p>
+      <p>It keeps going in the background: an ongoing notification shows the step countdown, and the step sounds play on time with the app closed or the screen off. Stopped halfway? <span class="ui">Pick up where I left off</span> resumes with your pause note. <span class="ui">Focus and breaks</span> runs focus rounds with short breaks; if time runs short, breaks shorten first.</p>
+    </div>
+    <div class="split-media">{{> device p-running kind=phone}}</div>
+  </div>
+</section>
+
+<h2 class="group-title" id="changes">When the day changes</h2>
+
+<section class="feature-block" id="adjust-time">
+  <div class="split">
+    <div>
+      <h2>Adjust time</h2>
+      <p>Tell Routiflex how long you really have. It keeps every essential step, uses short versions by priority, leaves out what no longer fits and shows the result as a preview: what stays, what becomes shorter and what is left out today, with the new finish time.</p>
+      <p>If even the essentials don't fit, it says so <em>before</em> anything is saved, for example <q>Pack my work bag needs 5 minutes. You have 4.</q>, and offers a later finish, editing the plan or stopping for today. Nothing changes until you tap <span class="ui">Accept changes</span>, and <span class="ui">Undo adjustment</span> restores the plan while keeping your progress.</p>
+      <p><a href="/#try-adjust-time">Try a simplified version on the home page</a>.</p>
+    </div>
+    <div class="split-media">{{> device p-adjust kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="leave-on-time">
+  <div class="split reverse">
+    <div>
+      <h2>Help me leave on time</h2>
+      <p>Routines that end with leaving the house can have a leave time. If you start late, <span class="ui">Help me leave on time</span> plans backwards from that moment: <q>You have 12 minutes before you leave</q>, with the steps that fit. You can also <span class="ui">Finish by a time</span> for any routine.</p>
+      <p>A wake-up alarm can carry a leave-by time too, so the morning plan starts from the right moment.</p>
+    </div>
+    <div class="split-media">{{> device p-leave kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="gap">
+  <div class="split">
+    <div>
+      <h2>I have a gap</h2>
+      <p>Got 15 free minutes? <span class="ui">I have a gap</span> lists steps from today's routines that still fit, in their full or short version. Pick one and a timer shows how much of your gap is left.</p>
+      <p>Gap time can be paused, survives the app closing, and is recorded once in the routine it came from, shown in History as <span class="ui">Done in a gap</span>.</p>
+    </div>
+    <div class="split-media">{{> device p-gap kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="low-energy">
+  <div class="split reverse">
+    <div>
+      <h2>Low-energy days</h2>
+      <p>The morning check-in asks how your energy is, from 1 (very low) to 5 (high). On a low day, Routiflex offers a lighter version of what is next, about 60 percent of the usual time, through the same preview. <q>Low energy is fine. A lighter version keeps the essential steps.</q></p>
+      <p>Your answer stays on the phone. Saving it to the diary is a separate choice.</p>
+    </div>
+    <div class="split-media">{{> device p-energy kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="what-if">
+  <h2>What if, usual times and restarting</h2>
+  <div class="what">
+    <div><strong>What if my week changes?</strong>Pick a day that gets less time and see two ways to handle a routine side by side, such as short on that day or full on a later one. Apply one, or undo it.</div>
+    <div><strong>Make this my usual time</strong>Suggested step lengths from how long steps really took, using active time only, after at least three runs.</div>
+    <div><strong>Help me restart</strong>Been away for a few days? Today offers one routine to pick to get going again.</div>
+  </div>
+</section>
+
+<h2 class="group-title" id="week">Week planner, shifts and rosters</h2>
+
+<section class="feature-block" id="week-planner">
+  <div class="split">
+    <div>
+      <h2>Week planner</h2>
+      <p>See the week day by day: the kind of day, shift or class hours (overnight allowed), protected rest days, free time and the routines planned. Give routines a <strong>weekly goal</strong> and use <span class="ui">Catch up</span> when you miss one.</p>
+      <p>Change several days at once with a preview, save a week as a template, or use a <strong>rotating roster</strong> from 1 to 28 days, with presets such as <span class="ui">Four on, four off</span>, <span class="ui">Two days, two nights, four off</span> and <span class="ui">Five on, two off</span>. Routines can repeat every 1 to 4 weeks. Every change has Undo.</p>
+    </div>
+    <div class="split-media">{{> device p-week kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="shift">
+  <div class="split reverse">
+    <div>
+      <h2>My shift changed and Plan my week</h2>
+      <p><span class="ui">My shift changed</span>: enter the new hours for one day and preview which routines still fit, could be shortened or could move. Medication reminders and wake-up alarms never move; the preview says so. One Undo reverses everything.</p>
+      <p><span class="ui">Plan my week</span>: set the work days, hours (different on some days if needed), travel time and rest days, then place routines before work, after work, at a set time or any time, for one week up to a year. See every day first, apply once.</p>
+    </div>
+    <div class="split-media">{{> device p-shift kind=phone}}</div>
+  </div>
+</section>
+
+<h2 class="group-title" id="alarms">Alarms and reminders <span class="pill pill-free">Free forever</span></h2>
+
+<section class="feature-block" id="alarms-detail">
+  <div class="split">
+    <div>
+      <h2>Wake-up alarms</h2>
+      <p>One-time or repeating alarms with your choice of days, sound, vibration and snooze length. They ring over the lock screen, after a restart, in airplane mode and with the app closed. <span class="ui">Skip next</span> skips one occurrence without turning the alarm off.</p>
+      <p>Link a routine and the ringing screen offers <span class="ui">Start routine</span>. In {{cfg.app.version}}, pressing a volume button while an alarm rings snoozes it and puts the volume back as it was. Routiflex warns you when exact alarms, notifications, full-screen alerts or the alarm volume would stop an alarm from ringing properly.</p>
+      <p class="note">One limit: if the volume is already at its highest and you press volume up (or at its lowest and you press volume down), Android reports no change, so that press does not snooze. Use the snooze button on screen.</p>
+    </div>
+    <div class="split-media">{{> device p-alarms kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="reminders">
+  <div class="split reverse">
+    <div>
+      <h2>Drink water and medication</h2>
+      <p><span class="ui">Drink water</span> sends gentle reminders across your waking hours, even across midnight, each with <span class="ui">Had water</span>, <span class="ui">Remind me later</span> and <span class="ui">Skip</span>.</p>
+      <p><span class="ui">Medication</span> reminders come at the times you choose, with optional start and end dates. <span class="ui">Mark as taken</span> records the time. The lock screen says only <q>Medication reminder</q> unless you choose to show the name. Routiflex does not give dose or medical advice.</p>
+      <p>A <strong>wind-down reminder</strong> can be worked out from your wake-up alarm.</p>
+    </div>
+    <div class="split-media">{{> device p-medication kind=phone}}</div>
+  </div>
+</section>
+
+<h2 class="group-title" id="wellbeing">Wellbeing and progress</h2>
+
+<section class="feature-block" id="history">
+  <div class="split">
+    <div>
+      <h2>History and insights</h2>
+      <p><strong>Progress</strong> shows the week in numbers (finished in full, short, moved, skipped on purpose, stopped early, active time), a month calendar and recent routines. A weekly review sums up the week.</p>
+      <p><strong>Insights</strong> are up to five plain observations from the last four weeks, such as <q>Before work takes about 4 min longer than planned</q>, plus mood and energy patterns. They are worked out on your phone; nothing is sent anywhere.</p>
+    </div>
+    <div class="split-media">{{> device p-insights kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="habits">
+  <div class="split reverse">
+    <div>
+      <h2>Habits, check-ins and the word of the day</h2>
+      <p>Add small habits, like a glass of water or ten pages of a book, with a number of days a week. Tick them on Today or the widget. The count starts again each week, so a missed day is just a missed day.</p>
+      <p>A <span class="ui">Morning check-in</span> and an <span class="ui">Evening reflection</span> take a minute each. A word of the day appears on Today and, if you like, on the widget.</p>
+    </div>
+    <div class="split-media">{{> device p-habits kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="diary">
+  <div class="split">
+    <div>
+      <h2>Private diary</h2>
+      <p>Energy, mood and a private note, each optional. The diary is never used to plan routines. With an <strong>app lock</strong> or <strong>diary lock</strong> on, notes are encrypted, the diary is kept out of screenshots and the recent-apps preview, and opening it needs your Routiflex PIN or, if you choose, your fingerprint, face or phone PIN.</p>
+      <p class="note">A forgotten Routiflex PIN cannot be recovered, and the app says so plainly. Alarms always ring without waiting for the lock.</p>
+    </div>
+    <div class="split-media">{{> device p-diary kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="movement">
+  <div class="split reverse">
+    <div>
+      <h2>Steps, Quick Walk and Quick Run</h2>
+      <p>After you tap <span class="ui">Count my steps</span>, Today shows today's steps from your phone's own step counter. Nothing leaves the phone.</p>
+      <p><span class="ui">Quick Walk</span> and Quick Run time your activity with pause, and measure distance with location if you allow it, or let you type it for a treadmill. A walk can count toward a routine. Your route is never saved, exported or sent: only the time, steps and distance are kept.</p>
+    </div>
+    <div class="split-media">{{> device p-walk kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="moment">
+  <div class="split">
+    <div>
+      <h2>Take a moment</h2>
+      <p><span class="ui">Draw a card</span>: choose a theme such as Calm, Focus, Rest or Encouragement (Faith is optional), turn one of three cards and keep the word if it helps. Free.</p>
+      <p><span class="ui">Card games</span>: Crazy Eights, Gin Rummy and Solitaire against Routiflex, at three levels, with calm words on the card backs. A relaxed few minutes that never changes your plans.</p>
+    </div>
+    <div class="split-media">{{> device p-cards kind=phone}}</div>
+  </div>
+</section>
+
+<h2 class="group-title" id="data">Privacy and your data</h2>
+
+<section class="feature-block" id="privacy">
+  <div class="split reverse">
+    <div>
+      <h2>Private by design</h2>
+      <p>No account, no ads, no analytics service, no Routiflex server. Your routines, history, diary and reminders are kept in a database on your phone and work offline. Android's automatic cloud backup is off for Routiflex; you decide where copies go.</p>
+      <p>Routiflex asks for a permission only when you use the feature that needs it: the camera only when you tap <span class="ui">Scan the code</span>, location only for a walk or run, the calendar only if you connect it. <a href="/privacy/">Privacy on this site</a> · <a href="{{cfg.links.privacyPolicy}}" rel="noopener">official privacy policy</a>.</p>
+    </div>
+    <div class="split-media">{{> device p-settings kind=phone}}</div>
+  </div>
+</section>
+
+<section class="feature-block" id="backup">
+  <div class="split">
+    <div>
+      <h2>Encrypted backup, export and transfer</h2>
+      <p><span class="ui">Back up now</span> saves one file encrypted with your password (AES-256, at least 10 characters). Restore checks the whole file and shows what it holds first; a wrong password or damaged file changes nothing.</p>
+      <p><span class="ui">Export history</span> makes a spreadsheet file (CSV) for reading; the diary is never included. To move phones, send selected records over your own Wi-Fi or hotspot: scan a QR code or type an 8-digit code, and the connection is end-to-end encrypted. The diary is sent only if you switch it on. <span class="ui">Erase my personal data</span> removes your records from the phone.</p>
+    </div>
+    <div class="split-media">{{> device p-backup kind=phone}}</div>
+  </div>
+</section>
+
+<h2 class="group-title" id="extras">Widget, calendar and languages</h2>
+
+<section class="feature-block" id="widget">
+      <h2>Home-screen widget</h2>
+      <p>The widget shows your next routine today, or the running step with its countdown, plus coming alarms and reminders. You can add habit ticks and the word of the day. Medication names stay hidden on it unless you choose to show them, and with the app lock on it shows no routine titles or habits at all.</p>
+</section>
+
+<section class="feature-block" id="calendar">
+  <h2>Calendar busy times</h2>
+  <p>Optionally let the planner see when you are busy. Only the start and end times of events in the calendars you choose are read, on your phone; titles, places, descriptions and guests are never read or saved. <span class="ui">Add this routine to my calendar</span> opens your calendar app so you can check the event before saving it.</p>
+</section>
+
+<section class="feature-block" id="languages">
+  <div class="split">
+    <div>
+      <h2>Languages and accessibility</h2>
+      <p>Routiflex speaks English, Spanish and Arabic (right to left), following your phone's language or your choice. Routines and notes you typed stay exactly as you wrote them. Dates and times follow your phone, in 12- or 24-hour format.</p>
+      <p>Layouts are tested at large text sizes and on small phones, foldables and tablets. Controls have TalkBack labels, and cards and habits are read as separate items. Choose light, dark or system theme and one of five colour themes.</p>
+    </div>
+    <div class="split-media">{{> device ar-today kind=phone}}</div>
+  </div>
+</section>
+
+</div>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="cta on-dark">
+      {{> logo}}
+      <div><h2>See which features are free</h2><p>Alarms, reminders, habits, check-ins, your history and backups stay free after the trial.</p></div>
+      <div><a class="btn btn-gold" href="/pricing/">Pricing</a></div>
+    </div>
+  </div>
+</section>

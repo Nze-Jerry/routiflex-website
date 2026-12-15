@@ -1,0 +1,111 @@
+{
+  "_readme": "Central settings for the Routiflex website. Edit here, then run: python tools/build.py. See README.md.",
+
+  "site": {
+    "name": "Routiflex",
+    "url": "https://routiflex.pages.dev",
+    "tagline": "Your routines. Your data. Your control.",
+    "developer": "Vantage Data Media",
+    "supportEmail": "vantagedatamedia@gmail.com",
+    "copyrightYear": 2026,
+    "locale": "en"
+  },
+
+  "app": {
+    "packageName": "com.vantagedatamedia.routiflex",
+    "version": "1.4.5",
+    "build": 17,
+    "platform": "Android",
+    "minAndroid": "Android 7.0 or later",
+    "category": "Productivity",
+    "languages": ["English", "Spanish", "Arabic"]
+  },
+
+  "download": {
+    "_help": "Set googlePlayLive to true only after the public production listing is confirmed. The button then links to googlePlayUrl. Never put testing links here.",
+    "googlePlayLive": false,
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.vantagedatamedia.routiflex",
+    "comingSoonText": "Coming soon to Google Play"
+  },
+
+  "pricing": {
+    "_help": "Set published to true once both products are active in Play Console at these prices. While false, the site describes the plans without amounts.",
+    "published": false,
+    "trialDays": 7,
+    "currency": "USD",
+    "yearly": "19.99",
+    "lifetime": "44.99",
+    "yearlyOfflineDays": 183
+  },
+
+  "links": {
+    "privacyPolicy": "https://nze-jerry.github.io/routiflex-privacy/",
+    "privacyPolicyDelete": "https://nze-jerry.github.io/routiflex-privacy/#delete",
+    "githubRepo": "https://github.com/Nze-Jerry/routiflex-website",
+    "playSubscriptions": "https://play.google.com/store/account/subscriptions"
+  },
+
+  "moreApps": [
+    {
+      "name": "Qash Compass",
+      "tagline": "Your finances. Your control.",
+      "description": "Qash Compass helps you manage income, expenses, savings, loans and financial goals while keeping your financial records stored locally. Built for people who value simplicity, independence and privacy.",
+      "features": [
+        "Income and expense tracking",
+        "Dashboards and reports by category and month",
+        "Savings goals and bills in Today's Compass",
+        "Loans with repayment plans",
+        "Receipts read on your own device",
+        "Works offline, records stored locally",
+        "No adverts, no account, no bank connection"
+      ],
+      "icon": "/assets/img/apps/qash-compass-icon-192.png",
+      "screenshot": "/assets/img/apps/qash-compass-dashboard.webp",
+      "screenshotSmall": "/assets/img/apps/qash-compass-dashboard-small.webp",
+      "screenshotAlt": "Qash Compass 3.4.1 on Windows: the dashboard with money available, wallets and recent records, shown with invented sample data.",
+      "website": "https://qash-compass.pages.dev/",
+      "microsoftStore": "https://apps.microsoft.com/detail/9PB5BHDLNRMC",
+      "googlePlayLive": false,
+      "googlePlayUrl": ""
+    }
+  ],
+
+  "nav": [
+    { "label": "Features", "href": "/features/" },
+    { "label": "How it works", "href": "/how-it-works/" },
+    { "label": "Screenshots", "href": "/screenshots/" },
+    { "label": "User guide", "href": "/guide/" },
+    { "label": "Pricing", "href": "/pricing/" },
+    { "label": "Help", "href": "/help/" }
+  ],
+
+  "footer": [
+    {
+      "title": "Routiflex",
+      "links": [
+        { "label": "Features", "href": "/features/" },
+        { "label": "How it works", "href": "/how-it-works/" },
+        { "label": "Screenshots", "href": "/screenshots/" },
+        { "label": "Pricing", "href": "/pricing/" },
+        { "label": "Download", "href": "/download/" }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        { "label": "User guide", "href": "/guide/" },
+        { "label": "Help and support", "href": "/help/" },
+        { "label": "What's new", "href": "/whats-new/" },
+        { "label": "About", "href": "/about/" }
+      ]
+    },
+    {
+      "title": "Privacy",
+      "links": [
+        { "label": "Privacy on this site", "href": "/privacy/" },
+        { "label": "Official privacy policy", "href": "https://nze-jerry.github.io/routiflex-privacy/" },
+        { "label": "Delete your data", "href": "https://nze-jerry.github.io/routiflex-privacy/#delete" }
+      ]
+    }
+  ]
+}
