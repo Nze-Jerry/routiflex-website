@@ -164,7 +164,12 @@
         img.alt = thumb.alt;
         img.width = thumb.width;
         img.height = thumb.height;
-        cap.textContent = link.dataset.caption + ' (' + (cur + 1) + ' of ' + v.length + ')';
+        cap.textContent = '';
+        var t = document.createElement('span');
+        t.textContent = link.dataset.caption;
+        if (link.dataset.lang) { t.lang = link.dataset.lang; t.dir = link.dataset.dir; }
+        cap.appendChild(t);
+        cap.appendChild(document.createTextNode(' (' + (cur + 1) + ' of ' + v.length + ')'));
       };
       var step = function (d) {
         var v = visible();

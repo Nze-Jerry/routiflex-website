@@ -247,6 +247,20 @@ def feature_cards(group=None, limit=None, link=True):
     return '<div class="feature-grid">%s</div>' % ''.join(out)
 
 
+LANG_CODES = {'العربية': ('ar', 'rtl'), 'Español': ('es', 'ltr')}
+
+
+def lang_attr(s):
+    """lang and dir for a caption written in the screenshot's own language."""
+    code = LANG_CODES.get(s['lang'])
+    return ' lang="%s" dir="%s"' % code if code else ''
+
+
+def data_lang(s):
+    code = LANG_CODES.get(s['lang'])
+    return ' data-lang="%s" data-dir="%s"' % code if code else ''
+
+
 def gallery():
     cats = SHOTS['categories']
     order = SHOTS['gallery']
@@ -259,12 +273,12 @@ def gallery():
         s = SHOTS['items'][key]
         tiles.append(
             '<li class="g-item g-%s" data-cat="%s" data-device="%s">'
-            '<a class="g-link" href="/assets/shots/%s-%d.webp" data-index="%d" data-caption="%s">'
-            '%s<span class="g-cap">%s<small>%s · %s</small></span></a></li>' % (
-                s['device'], s['cat'], s['device'], key, max(s['widths']), i, esc(s['caption']),
+            '<a class="g-link" href="/assets/shots/%s-%d.webp" data-index="%d" data-caption="%s"%s>'
+            '%s<span class="g-cap"><span%s>%s</span><small>%s · <span%s>%s</span></small></span></a></li>' % (
+                s['device'], s['cat'], s['device'], key, max(s['widths']), i, esc(s['caption']), data_lang(s),
                 shot(key, '', '(min-width: 1100px) 260px, (min-width: 700px) 30vw, 45vw'),
-                esc(s['caption']), esc({'phone': 'Phone', 'fold': 'Foldable', 'tablet': 'Tablet'}[s['device']]),
-                esc(s['lang'])))
+                lang_attr(s), esc(s['caption']), esc({'phone': 'Phone', 'fold': 'Foldable', 'tablet': 'Tablet'}[s['device']]),
+                lang_attr(s), esc(s['lang'])))
     return ('<div class="gallery-tools" role="group" aria-label="Filter screenshots">'
             '<button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>%s'
             '<span class="chip-sep" aria-hidden="true"></span>%s</div>'
