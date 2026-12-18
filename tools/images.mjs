@@ -4,7 +4,7 @@
 //   node tools/images.mjs [originalsFolder]
 //
 // The originals stay outside this repository (default:
-// ../Routiflex/marketing/screenshots/Website-1.4.5). Each item in
+// ../Routiflex/marketing/screenshots/Website-1.4.7). Each item in
 // src/data/screenshots.json names its original ("file") and gets WebP copies at
 // the widths listed there. Width and height are written back to the JSON so the
 // pages reserve the right space (no layout shift).

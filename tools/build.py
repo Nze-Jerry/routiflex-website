@@ -698,8 +698,9 @@ def check_site():
         # Vantage Data Media is never a link.
         for m in re.finditer(r'<a\b[^>]*>(?:(?!</a>).)*Vantage Data Media(?:(?!</a>).)*</a>', text, re.S):
             problems.append('%s: Vantage Data Media inside a link' % f.relative_to(ROOT))
-        if 'vantagedatamedia.com' in text:
-            problems.append('%s: vantagedatamedia.com must not appear' % f.relative_to(ROOT))
+        # The only allowed use of the domain is the contact address (1.4.7).
+        if 'vantagedatamedia.com' in text.replace('apps@vantagedatamedia.com', ''):
+            problems.append('%s: vantagedatamedia.com may appear only as apps@vantagedatamedia.com' % f.relative_to(ROOT))
     return problems
 
 

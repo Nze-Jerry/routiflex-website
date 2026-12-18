@@ -1,6 +1,6 @@
 {
-  "_readme": "Website screenshots. Originals (full resolution) are kept outside the repo; run node tools/images.mjs to make the WebP files. Real screens from the Routiflex 1.4.5 (build 17) release build on emulators, with made-up demo data.",
-  "originals": "../Routiflex/marketing/screenshots/Website-1.4.5",
+  "_readme": "Website screenshots. Originals (full resolution) are kept outside the repo; run node tools/images.mjs to make the WebP files. Real screens from Routiflex release builds on emulators, with made-up demo data: 1.4.5 (build 17), and Today, Reminders and Insights from 1.4.7 (build 19).",
+  "originals": "../Routiflex/marketing/screenshots/Website-1.4.7",
   "categories": [
     {
       "id": "today",
@@ -60,7 +60,6 @@
     "p-alarms",
     "p-alarm-edit",
     "p-water",
-    "p-medication",
     "p-habits",
     "p-diary",
     "p-walk",
@@ -95,7 +94,7 @@
       "cat": "today",
       "lang": "English",
       "caption": "Today: what is next",
-      "alt": "The Today screen: Morning Reset up next with its finish-by time, Start routine and Adjust time, the trial line, the next reminder and shortcuts. On the emulator it says there is no step counter.",
+      "alt": "The Today screen: Morning Reset up next with its finish-by time, Start routine and Adjust time, the trial line, the next reminder and shortcuts. The Steps card has Quick Walk and Quick Run; on the emulator it says there is no step counter.",
       "w": 720,
       "h": 1600,
       "widths": [
@@ -333,7 +332,7 @@
       "cat": "reminders",
       "lang": "English",
       "caption": "Alarms and reminders",
-      "alt": "The Reminders tab: a 6:45 weekday wake-up alarm linked to Morning Reset, drink-water reminders three times a day and a Vitamin D reminder.",
+      "alt": "The Reminders tab: a 6:45 weekday wake-up alarm linked to Morning Reset, and drink-water reminders three times a day.",
       "w": 720,
       "h": 1600,
       "widths": [
@@ -362,20 +361,6 @@
       "lang": "English",
       "caption": "Drink water",
       "alt": "Drink water settings: from 10 AM until 4 PM every 180 minutes, the days, Remind me later and the sound. Drink water is free.",
-      "w": 720,
-      "h": 1600,
-      "widths": [
-        360,
-        720
-      ]
-    },
-    "p-medication": {
-      "file": "p-medication.png",
-      "device": "phone",
-      "cat": "reminders",
-      "lang": "English",
-      "caption": "Medication reminder",
-      "alt": "A medication reminder: its time, days, optional start and end dates, and the switch that keeps its name off the lock screen.",
       "w": 720,
       "h": 1600,
       "widths": [
@@ -473,7 +458,7 @@
       "cat": "progress",
       "lang": "English",
       "caption": "Insights",
-      "alt": "Insights worked out on the phone: how often each routine was finished in full, and energy patterns by weekday.",
+      "alt": "The Insights dashboard for the last 7 days: full completion up from 68% to 79%, 15 of 19 scheduled, active time, focus time and time against plan.",
       "w": 720,
       "h": 1600,
       "widths": [
